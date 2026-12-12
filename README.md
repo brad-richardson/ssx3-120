@@ -1,5 +1,8 @@
 # ssx3-120
 
+> [!CAUTION]
+> **Deprecated and archived (December 2026).** This static-recompilation build is no longer maintained. Work moved to the Rust decomp: [andersfischernielsen/ssx3-decomp](https://github.com/andersfischernielsen/ssx3-decomp) for the game, [brad-richardson/ssx3-mobile](https://github.com/brad-richardson/ssx3-mobile) for Android and iOS, and [brad-richardson/ssx3-decomp-server](https://github.com/brad-richardson/ssx3-decomp-server) for online experiments.
+
 Fan project, not affiliated with or endorsed by Electronic Arts. Bring your
 own disc; no game data is distributed.
 
